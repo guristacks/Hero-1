@@ -142,7 +142,7 @@ section {
 
 ::selection {
   background: var(--orange);
-  color: var(--primary-color);
+  color: var(--white);
 }
 
 header {
@@ -155,7 +155,7 @@ header {
 
 .hero {
   height: 100vh;
-  background-image: url("/Hero.jpg");
+  background-image: url("/Hero7.jpg");
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
