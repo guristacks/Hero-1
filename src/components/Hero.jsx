@@ -21,7 +21,7 @@ const Hero = () => {
                 </li>
               </ul>
             </nav>
-            <button>Sign up</button>
+            <button>Code by guri</button>
           </div>
         </div>
       </header>
